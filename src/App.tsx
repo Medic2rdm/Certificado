@@ -486,7 +486,7 @@ export default function App() {
               <Field label="Cédula del médico">
                 <TextInput inputMode="numeric" value={state.sign.cedula} onChange={(e) => setSign("cedula", e.target.value)} placeholder="1709876543" />
               </Field>
-              <Field label="Registro SENCYT" className="sm:col-span-2" hint="Número de registro del médico ante la SENCYT.">
+              <Field label="Registro Senescyt" className="sm:col-span-2" hint="Número de registro del médico ante la SENCYT.">
                 <TextInput value={state.sign.senscyt} onChange={(e) => setSign("senscyt", e.target.value)} placeholder="2026-045871" />
               </Field>
               <div className="sm:col-span-2">
