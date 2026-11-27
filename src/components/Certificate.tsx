@@ -251,7 +251,7 @@ export default function Certificate({
             C.I. {sign.cedula || "—"}
           </p>
           <p className="text-[11.5px] font-semibold" style={{ color: VALUE }}>
-            Registro SENCYT N.º {sign.senscyt || "—"}
+           Registro Senescyt N.° {sign.senscyt || "-"}
           </p>
         </div>
 
